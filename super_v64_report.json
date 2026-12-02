@@ -1,56 +1,44 @@
 {
   "version": "6.4-forward",
-  "generatedAt": "2026-12-01T19:40:24.149Z",
-  "latestPeriod": "115068005",
+  "generatedAt": "2026-12-02T15:46:40.490Z",
+  "latestPeriod": "115068206",
   "baseline": 0.14010534075097258,
   "note": "Prospective tracking only. Models were chosen after examining v6.3 holdout; only NEW draws after first v6.4 run are scored. Historical v6.3 holdout results are not independent confirmation.",
-  "completedRounds": 915,
+  "completedRounds": 932,
   "active": {
-    "anchorPeriod": "115068000",
+    "anchorPeriod": "115068204",
     "picks": {
-      "HOT100": 38,
-      "GAP_SHORT": 54
+      "HOT100": 54,
+      "GAP_SHORT": 36
     },
     "draws": [
       {
-        "period": "115068001",
-        "number": 13
+        "period": "115068205",
+        "number": 38
       },
       {
-        "period": "115068002",
-        "number": 45
-      },
-      {
-        "period": "115068003",
+        "period": "115068206",
         "number": 1
-      },
-      {
-        "period": "115068004",
-        "number": 4
-      },
-      {
-        "period": "115068005",
-        "number": 60
       }
     ]
   },
   "results": {
     "HOT100": {
-      "rounds": 915,
-      "hits": 143,
-      "rate": 0.15628415300546447,
+      "rounds": 932,
+      "hits": 145,
+      "rate": 0.1555793991416309,
       "wilson95": {
-        "lower": 0.1341976309268336,
-        "upper": 0.18124476959138405
+        "lower": 0.13372766215466717,
+        "upper": 0.18025880735042862
       }
     },
     "GAP_SHORT": {
-      "rounds": 915,
-      "hits": 136,
-      "rate": 0.14863387978142076,
+      "rounds": 932,
+      "hits": 140,
+      "rate": 0.15021459227467812,
       "wilson95": {
-        "lower": 0.12705472436135057,
-        "upper": 0.17315110001577816
+        "lower": 0.1287144181233174,
+        "upper": 0.1745864823709543
       }
     }
   }
