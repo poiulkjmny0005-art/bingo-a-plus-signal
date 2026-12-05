@@ -323828,7 +323828,7 @@
     {
       "basePeriod": "115068817",
       "targetPeriod": "115068818",
-      "status": "pending",
+      "status": "settled",
       "createdAt": "2026-12-05T17:27:03.828Z",
       "strategy": "V3_HOT_DIVERSIFIED",
       "tickets": [
@@ -323882,20 +323882,217 @@
           66,
           78
         ]
+      ],
+      "results": [
+        {
+          "ticket": [
+            9,
+            41,
+            75
+          ],
+          "hits": [],
+          "hitCount": 0,
+          "fullHit": false
+        },
+        {
+          "ticket": [
+            24,
+            49,
+            64
+          ],
+          "hits": [],
+          "hitCount": 0,
+          "fullHit": false
+        },
+        {
+          "ticket": [
+            17,
+            43,
+            57
+          ],
+          "hits": [
+            43
+          ],
+          "hitCount": 1,
+          "fullHit": false
+        },
+        {
+          "ticket": [
+            3,
+            62,
+            76
+          ],
+          "hits": [
+            62,
+            76
+          ],
+          "hitCount": 2,
+          "fullHit": false
+        },
+        {
+          "ticket": [
+            26,
+            33,
+            34
+          ],
+          "hits": [
+            33,
+            34
+          ],
+          "hitCount": 2,
+          "fullHit": false
+        },
+        {
+          "ticket": [
+            14,
+            40,
+            41
+          ],
+          "hits": [],
+          "hitCount": 0,
+          "fullHit": false
+        },
+        {
+          "ticket": [
+            30,
+            37,
+            80
+          ],
+          "hits": [],
+          "hitCount": 0,
+          "fullHit": false
+        },
+        {
+          "ticket": [
+            45,
+            55,
+            58
+          ],
+          "hits": [],
+          "hitCount": 0,
+          "fullHit": false
+        },
+        {
+          "ticket": [
+            2,
+            15,
+            50
+          ],
+          "hits": [
+            15,
+            50
+          ],
+          "hitCount": 2,
+          "fullHit": false
+        },
+        {
+          "ticket": [
+            20,
+            66,
+            78
+          ],
+          "hits": [],
+          "hitCount": 0,
+          "fullHit": false
+        }
+      ],
+      "fullHitTickets": 0,
+      "anyFullHit": false,
+      "actualNumbers": [
+        6,
+        13,
+        15,
+        18,
+        19,
+        22,
+        33,
+        34,
+        35,
+        39,
+        43,
+        50,
+        52,
+        54,
+        56,
+        62,
+        63,
+        74,
+        76,
+        77
+      ],
+      "settledAt": "2026-12-05T23:23:19.296Z"
+    },
+    {
+      "basePeriod": "115068821",
+      "targetPeriod": "115068822",
+      "status": "pending",
+      "createdAt": "2026-12-05T23:23:19.307Z",
+      "strategy": "V3_HOT_DIVERSIFIED",
+      "tickets": [
+        [
+          33,
+          41,
+          75
+        ],
+        [
+          9,
+          34,
+          64
+        ],
+        [
+          30,
+          40,
+          76
+        ],
+        [
+          24,
+          43,
+          58
+        ],
+        [
+          3,
+          15,
+          80
+        ],
+        [
+          17,
+          26,
+          57
+        ],
+        [
+          14,
+          49,
+          62
+        ],
+        [
+          19,
+          50,
+          55
+        ],
+        [
+          2,
+          37,
+          41
+        ],
+        [
+          7,
+          35,
+          78
+        ]
       ]
     }
   ],
-  "latestHistoryPeriod": "115068817",
-  "nextTargetPeriod": "115068818",
-  "lastRunAt": "2026-12-05T18:52:42.453Z",
+  "latestHistoryPeriod": "115068821",
+  "nextTargetPeriod": "115068822",
+  "lastRunAt": "2026-12-05T23:23:19.377Z",
   "summary": {
-    "totalPredictions": 1625,
+    "totalPredictions": 1626,
     "pendingPeriods": 1,
-    "settledPeriods": 1624,
+    "settledPeriods": 1625,
     "winningPeriods": 209,
     "fullHitTickets": 217,
-    "missedPeriods": 10009,
-    "hitRate": 12.87
+    "missedPeriods": 10012,
+    "hitRate": 12.86
   },
   "missedPeriods": [
     "115057186",
@@ -333906,6 +334103,9 @@
     "115068814",
     "115068815",
     "115068816",
-    "115068817"
+    "115068817",
+    "115068819",
+    "115068820",
+    "115068821"
   ]
 }
