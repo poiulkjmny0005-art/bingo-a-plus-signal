@@ -117814,7 +117814,7 @@
     {
       "basePeriod": "115068928",
       "targetPeriod": "115068929",
-      "status": "pending",
+      "status": "settled",
       "createdAt": "2026-12-06T08:18:42.095Z",
       "sourceVersion": "V3.1",
       "originalTickets": [
@@ -117887,16 +117887,159 @@
           33,
           52
         ]
+      ],
+      "oneResults": [
+        {
+          "ticket": [
+            22,
+            66,
+            73
+          ],
+          "hits": [
+            66
+          ],
+          "hitCount": 1,
+          "fullHit": false
+        }
+      ],
+      "twoResults": [
+        {
+          "ticket": [
+            22,
+            66,
+            73
+          ],
+          "hits": [
+            66
+          ],
+          "hitCount": 1,
+          "fullHit": false
+        },
+        {
+          "ticket": [
+            28,
+            33,
+            52
+          ],
+          "hits": [
+            33
+          ],
+          "hitCount": 1,
+          "fullHit": false
+        }
+      ],
+      "actualNumbers": [
+        4,
+        20,
+        24,
+        25,
+        27,
+        30,
+        31,
+        33,
+        35,
+        40,
+        44,
+        49,
+        51,
+        53,
+        62,
+        63,
+        66,
+        67,
+        69,
+        70
+      ],
+      "oneWin": false,
+      "twoWin": false,
+      "settledAt": "2026-12-06T17:18:05.708Z"
+    },
+    {
+      "basePeriod": "115069020",
+      "targetPeriod": "115069021",
+      "status": "pending",
+      "createdAt": "2026-12-06T17:18:06.178Z",
+      "sourceVersion": "V3.1",
+      "originalTickets": [
+        [
+          9,
+          37,
+          66
+        ],
+        [
+          1,
+          13,
+          23
+        ],
+        [
+          15,
+          34,
+          46
+        ],
+        [
+          17,
+          22,
+          68
+        ],
+        [
+          4,
+          31,
+          44
+        ],
+        [
+          60,
+          61,
+          77
+        ],
+        [
+          12,
+          56,
+          66
+        ],
+        [
+          2,
+          19,
+          28
+        ],
+        [
+          37,
+          38,
+          52
+        ],
+        [
+          8,
+          78,
+          80
+        ]
+      ],
+      "selectedOne": [
+        [
+          9,
+          23,
+          34
+        ]
+      ],
+      "selectedTwo": [
+        [
+          9,
+          23,
+          34
+        ],
+        [
+          17,
+          37,
+          66
+        ]
       ]
     }
   ],
   "missedPeriods": 0,
-  "latestHistoryPeriod": "115068928",
-  "nextTargetPeriod": "115068929",
-  "lastRunAt": "2026-12-06T08:18:42.096Z",
+  "latestHistoryPeriod": "115069020",
+  "nextTargetPeriod": "115069021",
+  "lastRunAt": "2026-12-06T17:18:06.178Z",
   "summary": {
-    "totalPredictions": 836,
-    "settledPeriods": 835,
+    "totalPredictions": 837,
+    "settledPeriods": 836,
     "pendingPeriods": 1,
     "selectedOneWinningPeriods": 12,
     "selectedTwoWinningPeriods": 34,
