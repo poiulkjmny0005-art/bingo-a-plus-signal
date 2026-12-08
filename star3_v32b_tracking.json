@@ -129387,7 +129387,7 @@
     {
       "basePeriod": "115069295",
       "targetPeriod": "115069296",
-      "status": "pending",
+      "status": "settled",
       "createdAt": "2026-12-08T05:03:39.441Z",
       "sourceVersion": "V3.1",
       "originalTickets": [
@@ -129476,21 +129476,175 @@
         1.406263
       ],
       "totalScore": 4.691491,
-      "evaluatedCandidates": 196830
+      "evaluatedCandidates": 196830,
+      "threeResults": [
+        {
+          "ticket": [
+            4,
+            35,
+            60
+          ],
+          "hits": [
+            4,
+            35
+          ],
+          "hitCount": 2,
+          "fullHit": false
+        },
+        {
+          "ticket": [
+            53,
+            59,
+            77
+          ],
+          "hits": [],
+          "hitCount": 0,
+          "fullHit": false
+        },
+        {
+          "ticket": [
+            17,
+            50,
+            54
+          ],
+          "hits": [],
+          "hitCount": 0,
+          "fullHit": false
+        }
+      ],
+      "actualNumbers": [
+        3,
+        4,
+        9,
+        12,
+        15,
+        18,
+        24,
+        27,
+        35,
+        36,
+        42,
+        43,
+        52,
+        55,
+        56,
+        61,
+        62,
+        67,
+        69,
+        80
+      ],
+      "threeWin": false,
+      "fullHitGroups": 0,
+      "settledAt": "2026-12-08T16:36:03.422Z"
+    },
+    {
+      "basePeriod": "115069426",
+      "targetPeriod": "115069427",
+      "status": "pending",
+      "createdAt": "2026-12-08T16:36:04.002Z",
+      "sourceVersion": "V3.1",
+      "originalTickets": [
+        [
+          36,
+          49,
+          59
+        ],
+        [
+          15,
+          56,
+          64
+        ],
+        [
+          1,
+          16,
+          37
+        ],
+        [
+          38,
+          61,
+          71
+        ],
+        [
+          8,
+          26,
+          46
+        ],
+        [
+          3,
+          52,
+          62
+        ],
+        [
+          23,
+          54,
+          70
+        ],
+        [
+          19,
+          33,
+          60
+        ],
+        [
+          44,
+          58,
+          59
+        ],
+        [
+          47,
+          74,
+          80
+        ]
+      ],
+      "selectedThree": [
+        [
+          16,
+          56,
+          61
+        ],
+        [
+          46,
+          52,
+          54
+        ],
+        [
+          19,
+          59,
+          80
+        ]
+      ],
+      "sourceGroups": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "groupScores": [
+        1.730673,
+        1.630246,
+        1.664374
+      ],
+      "totalScore": 5.025292,
+      "evaluatedCandidates": 179334
     }
   ],
   "missedPeriods": 0,
-  "latestHistoryPeriod": "115069295",
-  "nextTargetPeriod": "115069296",
-  "lastRunAt": "2026-12-08T05:03:39.441Z",
+  "latestHistoryPeriod": "115069426",
+  "nextTargetPeriod": "115069427",
+  "lastRunAt": "2026-12-08T16:36:04.002Z",
   "summary": {
-    "totalPredictions": 835,
-    "settledPeriods": 834,
+    "totalPredictions": 836,
+    "settledPeriods": 835,
     "pendingPeriods": 1,
     "selectedThreeWinningPeriods": 41,
     "selectedThreeFullHitGroups": 41,
-    "selectedThreeHitRate": 4.92,
-    "totalTicketsSettled": 2502,
+    "selectedThreeHitRate": 4.91,
+    "totalTicketsSettled": 2505,
     "perTicketFullHitRate": 1.64
   }
 }
