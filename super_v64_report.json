@@ -1,40 +1,68 @@
 {
   "version": "6.4-forward",
-  "generatedAt": "2026-12-12T10:36:01.951Z",
-  "latestPeriod": "115070173",
+  "generatedAt": "2026-12-13T02:15:07.017Z",
+  "latestPeriod": "115070276",
   "baseline": 0.14010534075097258,
   "note": "Prospective tracking only. Models were chosen after examining v6.3 holdout; only NEW draws after first v6.4 run are scored. Historical v6.3 holdout results are not independent confirmation.",
-  "completedRounds": 1096,
+  "completedRounds": 1104,
   "active": {
-    "anchorPeriod": "115070172",
+    "anchorPeriod": "115070268",
     "picks": {
-      "HOT100": 49,
-      "GAP_SHORT": 19
+      "HOT100": 19,
+      "GAP_SHORT": 31
     },
     "draws": [
       {
-        "period": "115070173",
-        "number": 70
+        "period": "115070269",
+        "number": 51
+      },
+      {
+        "period": "115070270",
+        "number": 9
+      },
+      {
+        "period": "115070271",
+        "number": 18
+      },
+      {
+        "period": "115070272",
+        "number": 76
+      },
+      {
+        "period": "115070273",
+        "number": 71
+      },
+      {
+        "period": "115070274",
+        "number": 24
+      },
+      {
+        "period": "115070275",
+        "number": 11
+      },
+      {
+        "period": "115070276",
+        "number": 75
       }
     ]
   },
   "results": {
     "HOT100": {
-      "rounds": 1096,
-      "hits": 171,
-      "rate": 0.15602189781021897,
+      "rounds": 1104,
+      "hits": 175,
+      "rate": 0.1585144927536232,
       "wilson95": {
-        "lower": 0.13574358766045969,
-        "upper": 0.1787031472148169
+        "lower": 0.13815930541849603,
+        "upper": 0.18123798025844556
       }
     },
     "GAP_SHORT": {
-      "rounds": 1096,
+      "rounds": 1104,
       "hits": 158,
-      "rate": 0.14416058394160583,
+      "rate": 0.1431159420289855,
       "wilson95": {
-        "lower": 0.12460711900194973,
-        "upper": 0.16619984811040536
+        "lower": 0.12369479220280738,
+        "upper": 0.1650121854012111
       }
     }
   }
